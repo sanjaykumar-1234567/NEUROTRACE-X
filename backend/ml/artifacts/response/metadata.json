@@ -1,0 +1,479 @@
+{
+  "dataset_name": "ednet_kt1_benchmark_subset",
+  "target_definition": "Predict P(is_correct = 1) at step t using strictly causal prior features (< t) and training-split item/skill priors.",
+  "feature_names": [
+    "learner_prior_correct_rate",
+    "learner_prior_attempts",
+    "learner_recent5_correct_rate",
+    "learner_prior_mean_rt_sec",
+    "question_train_correct_rate",
+    "skill_train_correct_rate",
+    "toeic_part",
+    "log_prev_elapsed_sec",
+    "log_time_since_prev_sec"
+  ],
+  "train_samples": 67376,
+  "val_samples": 15779,
+  "test_samples": 16497,
+  "logistic_regression": {
+    "model_name": "logreg_response_ednet",
+    "model_version": "1.0.0",
+    "tuned_l2": 0.2,
+    "val_log_loss": 0.5993,
+    "training_duration_sec": 4.601,
+    "metrics": {
+      "sample_size": 16497,
+      "positive_count": 10912,
+      "negative_count": 5585,
+      "positive_rate": 0.6615,
+      "roc_auc": 0.688,
+      "log_loss": 0.5877,
+      "brier_score": 0.2005,
+      "accuracy": 0.6966,
+      "precision": 0.7085,
+      "recall": 0.9198,
+      "f1_score": 0.8004,
+      "confusion_matrix": {
+        "tp": 10037,
+        "fp": 4130,
+        "tn": 1455,
+        "fn": 875
+      },
+      "roc_curve": [
+        {
+          "threshold": 1.01,
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "threshold": 0.8277,
+          "fpr": 0.0143,
+          "tpr": 0.0556
+        },
+        {
+          "threshold": 0.8112,
+          "fpr": 0.0328,
+          "tpr": 0.1091
+        },
+        {
+          "threshold": 0.7976,
+          "fpr": 0.0541,
+          "tpr": 0.1613
+        },
+        {
+          "threshold": 0.7859,
+          "fpr": 0.0754,
+          "tpr": 0.2133
+        },
+        {
+          "threshold": 0.7732,
+          "fpr": 0.1051,
+          "tpr": 0.2612
+        },
+        {
+          "threshold": 0.7611,
+          "fpr": 0.1343,
+          "tpr": 0.3092
+        },
+        {
+          "threshold": 0.7489,
+          "fpr": 0.1626,
+          "tpr": 0.3577
+        },
+        {
+          "threshold": 0.737,
+          "fpr": 0.1891,
+          "tpr": 0.4072
+        },
+        {
+          "threshold": 0.725,
+          "fpr": 0.2235,
+          "tpr": 0.4525
+        },
+        {
+          "threshold": 0.7115,
+          "fpr": 0.2534,
+          "tpr": 0.5003
+        },
+        {
+          "threshold": 0.699,
+          "fpr": 0.2877,
+          "tpr": 0.5456
+        },
+        {
+          "threshold": 0.6852,
+          "fpr": 0.3253,
+          "tpr": 0.5894
+        },
+        {
+          "threshold": 0.6703,
+          "fpr": 0.362,
+          "tpr": 0.6336
+        },
+        {
+          "threshold": 0.6552,
+          "fpr": 0.4038,
+          "tpr": 0.6752
+        },
+        {
+          "threshold": 0.6388,
+          "fpr": 0.4444,
+          "tpr": 0.7175
+        },
+        {
+          "threshold": 0.6205,
+          "fpr": 0.4881,
+          "tpr": 0.7581
+        },
+        {
+          "threshold": 0.6002,
+          "fpr": 0.5379,
+          "tpr": 0.7956
+        },
+        {
+          "threshold": 0.5792,
+          "fpr": 0.5875,
+          "tpr": 0.8332
+        },
+        {
+          "threshold": 0.5536,
+          "fpr": 0.6432,
+          "tpr": 0.8677
+        },
+        {
+          "threshold": 0.5231,
+          "fpr": 0.7019,
+          "tpr": 0.9007
+        },
+        {
+          "threshold": 0.4838,
+          "fpr": 0.7626,
+          "tpr": 0.9326
+        },
+        {
+          "threshold": 0.43,
+          "fpr": 0.8315,
+          "tpr": 0.9603
+        },
+        {
+          "threshold": 0.3508,
+          "fpr": 0.906,
+          "tpr": 0.9852
+        },
+        {
+          "threshold": 0.0,
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "reliability_bins": [
+        {
+          "bin_label": "0-20%",
+          "count": 56,
+          "mean_predicted": 0.1854,
+          "empirical_rate": 0.1607
+        },
+        {
+          "bin_label": "20-40%",
+          "count": 1033,
+          "mean_predicted": 0.3234,
+          "empirical_rate": 0.2962
+        },
+        {
+          "bin_label": "40-60%",
+          "count": 3710,
+          "mean_predicted": 0.5222,
+          "empirical_rate": 0.5143
+        },
+        {
+          "bin_label": "60-80%",
+          "count": 9776,
+          "mean_predicted": 0.7092,
+          "empirical_rate": 0.7203
+        },
+        {
+          "bin_label": "80-100%",
+          "count": 1922,
+          "mean_predicted": 0.8235,
+          "empirical_rate": 0.8569
+        }
+      ]
+    },
+    "feature_importance": [
+      {
+        "feature": "question_train_correct_rate",
+        "importance": 0.562,
+        "coef": 0.531
+      },
+      {
+        "feature": "learner_prior_correct_rate",
+        "importance": 0.1659,
+        "coef": 0.1567
+      },
+      {
+        "feature": "learner_recent5_correct_rate",
+        "importance": 0.1103,
+        "coef": 0.1042
+      },
+      {
+        "feature": "skill_train_correct_rate",
+        "importance": 0.0683,
+        "coef": 0.0646
+      },
+      {
+        "feature": "toeic_part",
+        "importance": 0.0269,
+        "coef": -0.0254
+      },
+      {
+        "feature": "learner_prior_attempts",
+        "importance": 0.0266,
+        "coef": 0.0252
+      },
+      {
+        "feature": "log_time_since_prev_sec",
+        "importance": 0.0176,
+        "coef": -0.0166
+      },
+      {
+        "feature": "log_prev_elapsed_sec",
+        "importance": 0.0124,
+        "coef": 0.0117
+      },
+      {
+        "feature": "learner_prior_mean_rt_sec",
+        "importance": 0.0099,
+        "coef": 0.0094
+      }
+    ],
+    "artifact_path": "C:\\projects new\\NEUROTRACE\\backend\\ml\\artifacts\\response\\logreg_response.joblib",
+    "artifact_bytes": 605
+  },
+  "xgboost": {
+    "model_name": "xgb_response_ednet",
+    "model_version": "1.0.0",
+    "tuned_max_depth": 3,
+    "val_log_loss": 0.6765,
+    "training_duration_sec": 7.34,
+    "metrics": {
+      "sample_size": 16497,
+      "positive_count": 10912,
+      "negative_count": 5585,
+      "positive_rate": 0.6615,
+      "roc_auc": 0.6789,
+      "log_loss": 0.6635,
+      "brier_score": 0.2139,
+      "accuracy": 0.6878,
+      "precision": 0.7383,
+      "recall": 0.818,
+      "f1_score": 0.7761,
+      "confusion_matrix": {
+        "tp": 8926,
+        "fp": 3164,
+        "tn": 2421,
+        "fn": 1986
+      },
+      "roc_curve": [
+        {
+          "threshold": 1.01,
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "threshold": 0.9916,
+          "fpr": 0.0188,
+          "tpr": 0.0535
+        },
+        {
+          "threshold": 0.9846,
+          "fpr": 0.0396,
+          "tpr": 0.1074
+        },
+        {
+          "threshold": 0.9679,
+          "fpr": 0.0684,
+          "tpr": 0.1561
+        },
+        {
+          "threshold": 0.9309,
+          "fpr": 0.0983,
+          "tpr": 0.2058
+        },
+        {
+          "threshold": 0.9005,
+          "fpr": 0.1198,
+          "tpr": 0.2614
+        },
+        {
+          "threshold": 0.8695,
+          "fpr": 0.1481,
+          "tpr": 0.3097
+        },
+        {
+          "threshold": 0.8439,
+          "fpr": 0.1769,
+          "tpr": 0.3585
+        },
+        {
+          "threshold": 0.8111,
+          "fpr": 0.2014,
+          "tpr": 0.4079
+        },
+        {
+          "threshold": 0.7828,
+          "fpr": 0.2337,
+          "tpr": 0.4536
+        },
+        {
+          "threshold": 0.7541,
+          "fpr": 0.265,
+          "tpr": 0.5004
+        },
+        {
+          "threshold": 0.7274,
+          "fpr": 0.2929,
+          "tpr": 0.5499
+        },
+        {
+          "threshold": 0.6999,
+          "fpr": 0.3295,
+          "tpr": 0.5929
+        },
+        {
+          "threshold": 0.6719,
+          "fpr": 0.3653,
+          "tpr": 0.6366
+        },
+        {
+          "threshold": 0.6388,
+          "fpr": 0.4041,
+          "tpr": 0.6789
+        },
+        {
+          "threshold": 0.6016,
+          "fpr": 0.4449,
+          "tpr": 0.7203
+        },
+        {
+          "threshold": 0.5649,
+          "fpr": 0.4885,
+          "tpr": 0.7599
+        },
+        {
+          "threshold": 0.5261,
+          "fpr": 0.538,
+          "tpr": 0.7978
+        },
+        {
+          "threshold": 0.4786,
+          "fpr": 0.5905,
+          "tpr": 0.8341
+        },
+        {
+          "threshold": 0.4342,
+          "fpr": 0.6469,
+          "tpr": 0.8692
+        },
+        {
+          "threshold": 0.3848,
+          "fpr": 0.7062,
+          "tpr": 0.9008
+        },
+        {
+          "threshold": 0.3332,
+          "fpr": 0.7721,
+          "tpr": 0.9295
+        },
+        {
+          "threshold": 0.2711,
+          "fpr": 0.843,
+          "tpr": 0.9553
+        },
+        {
+          "threshold": 0.1912,
+          "fpr": 0.9178,
+          "tpr": 0.9792
+        },
+        {
+          "threshold": 0.0,
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "reliability_bins": [
+        {
+          "bin_label": "0-20%",
+          "count": 765,
+          "mean_predicted": 0.1439,
+          "empirical_rate": 0.3373
+        },
+        {
+          "bin_label": "20-40%",
+          "count": 2143,
+          "mean_predicted": 0.3104,
+          "empirical_rate": 0.4288
+        },
+        {
+          "bin_label": "40-60%",
+          "count": 3219,
+          "mean_predicted": 0.5049,
+          "empirical_rate": 0.5788
+        },
+        {
+          "bin_label": "60-80%",
+          "count": 4535,
+          "mean_predicted": 0.7059,
+          "empirical_rate": 0.7118
+        },
+        {
+          "bin_label": "80-100%",
+          "count": 5835,
+          "mean_predicted": 0.9199,
+          "empirical_rate": 0.7959
+        }
+      ]
+    },
+    "feature_importance": [
+      {
+        "feature": "question_train_correct_rate",
+        "importance": 0.5407
+      },
+      {
+        "feature": "learner_prior_correct_rate",
+        "importance": 0.1653
+      },
+      {
+        "feature": "skill_train_correct_rate",
+        "importance": 0.0653
+      },
+      {
+        "feature": "learner_recent5_correct_rate",
+        "importance": 0.0561
+      },
+      {
+        "feature": "log_prev_elapsed_sec",
+        "importance": 0.0493
+      },
+      {
+        "feature": "log_time_since_prev_sec",
+        "importance": 0.042
+      },
+      {
+        "feature": "learner_prior_attempts",
+        "importance": 0.0399
+      },
+      {
+        "feature": "learner_prior_mean_rt_sec",
+        "importance": 0.0233
+      },
+      {
+        "feature": "toeic_part",
+        "importance": 0.018
+      }
+    ],
+    "artifact_path": "C:\\projects new\\NEUROTRACE\\backend\\ml\\artifacts\\response\\xgb_response.json",
+    "artifact_bytes": 146905
+  },
+  "scaler_path": "C:\\projects new\\NEUROTRACE\\backend\\ml\\artifacts\\response\\scaler_response.joblib",
+  "saved_at": "2026-12-16T14:22:20.801022+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "dataset_name": "ednet_kt1_benchmark_subset",
+  "official_source": "https://github.com/riiid/ednet",
+  "license": "CC BY-NC-SA 4.0",
+  "raw_zip_path": "C:\\projects new\\NEUROTRACE\\data\\raw\\ednet_kt1\\EdNet-KT1.zip",
+  "raw_zip_bytes": 1201163816,
+  "processed_csv_path": "C:\\projects new\\NEUROTRACE\\data\\processed\\ednet_kt1_subset.csv",
+  "processed_csv_bytes": 5819673,
+  "processed_csv_sha256": "bd06241a3107bc2997245e92854a91bb00d617f65992304ba4782ead6064862f",
+  "learners_count": 348,
+  "interactions_count": 100000,
+  "unique_questions": 10607,
+  "unique_primary_skills": 142,
+  "overall_correct_rate": 0.6478,
+  "missing_fields_preserved_null": [
+    "confidence_rating",
+    "hint_usage",
+    "retry_count",
+    "attempt_number",
+    "prerequisite_relationships"
+  ],
+  "created_at": "2026-12-16T14:19:18.940269+00:00"
+}

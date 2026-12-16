@@ -1,0 +1,23 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+BACKEND_DIR = PROJECT_ROOT / "backend"
+DATA_DIR = PROJECT_ROOT / "data"
+RAW_DATA_DIR = DATA_DIR / "raw"
+PROCESSED_DATA_DIR = DATA_DIR / "processed"
+
+EDNET_CONTENTS_DIR = RAW_DATA_DIR / "ednet_contents" / "contents"
+EDNET_QUESTIONS_CSV = EDNET_CONTENTS_DIR / "questions.csv"
+EDNET_KT1_DIR = RAW_DATA_DIR / "ednet_kt1"
+EDNET_KT1_ZIP = EDNET_KT1_DIR / "EdNet-KT1.zip"
+EDNET_KT1_LEARNERS_DIR = EDNET_KT1_DIR / "learners"
+OULAD_DIR = RAW_DATA_DIR / "oulad"
+
+ML_DIR = BACKEND_DIR / "ml"
+ARTIFACTS_DIR = ML_DIR / "artifacts"
+DKT_ARTIFACTS_DIR = ARTIFACTS_DIR / "dkt"
+RESPONSE_ARTIFACTS_DIR = ARTIFACTS_DIR / "response"
+CLUSTERING_ARTIFACTS_DIR = ARTIFACTS_DIR / "clustering"
+EXPERIMENTS_DIR = ML_DIR / "experiments"
+
+DEFAULT_SEED = 42

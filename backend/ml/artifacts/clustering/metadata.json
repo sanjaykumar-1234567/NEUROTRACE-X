@@ -1,0 +1,76 @@
+{
+  "status": "trained",
+  "model_name": "kmeans_behaviour_ednet",
+  "model_version": "1.0.0",
+  "dataset_name": "ednet_kt1_benchmark_subset",
+  "feature_names": [
+    "accuracy",
+    "median_rt_sec",
+    "p90_rt_sec",
+    "log_interaction_count",
+    "activity_regularity_cv",
+    "unique_skills_ratio"
+  ],
+  "train_learners": 243,
+  "test_learners": 53,
+  "selected_k": 2,
+  "train_silhouette_score": 0.4116,
+  "test_silhouette_score": 0.413,
+  "seed_stability_agreement": 0.9836,
+  "k_diagnostics": [
+    {
+      "k": 2,
+      "train_silhouette": 0.4116
+    },
+    {
+      "k": 3,
+      "train_silhouette": 0.278
+    },
+    {
+      "k": 4,
+      "train_silhouette": 0.3028
+    },
+    {
+      "k": 5,
+      "train_silhouette": 0.2902
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "label": "Pattern Group 1",
+      "learner_count": 172,
+      "share_pct": 70.8,
+      "description": "lower observed accuracy; lower interaction volume; more regular pacing",
+      "centroid_raw": {
+        "accuracy": 0.4144,
+        "median_rt_sec": 20.3785,
+        "p90_rt_sec": 44.016,
+        "log_interaction_count": 3.6394,
+        "activity_regularity_cv": 3.0268,
+        "unique_skills_ratio": 0.6502
+      }
+    },
+    {
+      "cluster_id": 1,
+      "label": "Pattern Group 2",
+      "learner_count": 71,
+      "share_pct": 29.2,
+      "description": "higher observed accuracy; higher interaction volume; irregular inter-event intervals",
+      "centroid_raw": {
+        "accuracy": 0.6549,
+        "median_rt_sec": 23.5275,
+        "p90_rt_sec": 51.1023,
+        "log_interaction_count": 6.2103,
+        "activity_regularity_cv": 8.3358,
+        "unique_skills_ratio": 0.2406
+      }
+    }
+  ],
+  "training_duration_sec": 0.111,
+  "scaler_path": "C:\\projects new\\NEUROTRACE\\backend\\ml\\artifacts\\clustering\\scaler_behaviour.joblib",
+  "artifact_path": "C:\\projects new\\NEUROTRACE\\backend\\ml\\artifacts\\clustering\\kmeans_behaviour.joblib",
+  "artifact_bytes": 494,
+  "disclaimer": "Clusters summarize observed EdNet KT1 interaction patterns (accuracy, latency, volume, pacing regularity, skill breadth) and do not represent fixed learning styles or personality traits.",
+  "saved_at": "2026-12-16T14:22:21.134225+00:00"
+}
